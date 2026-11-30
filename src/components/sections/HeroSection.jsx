@@ -1,4 +1,5 @@
-import { useId } from 'react'
+import { useId, useEffect, useRef } from 'react'
+import gsap from 'gsap'
 import {
   Star,
   Calendar,
@@ -65,9 +66,87 @@ const YELLOW_CRESCENT =
 export default function HeroSection() {
   const rawId = useId()
   const maskId = 'hero-wave-mask-' + rawId.replace(/:/g, '')
+  const sectionRef = useRef(null)
+
+  useEffect(() => {
+    const preloaderVisible = !!document.getElementById('nlh-preloader')
+    const introDelay = preloaderVisible ? 0.85 : 0.05
+
+    const mm = gsap.matchMedia(sectionRef)
+    mm.add('(prefers-reduced-motion: no-preference)', () => {
+      const tl = gsap.timeline({ delay: introDelay })
+
+      tl.from('.hero-stagger', {
+        y: 22,
+        opacity: 0,
+        duration: 0.55,
+        stagger: 0.08,
+        ease: 'power3.out',
+        clearProps: 'transform,opacity',
+      })
+        .from(
+          '.hero-visual',
+          {
+            x: 24,
+            scale: 0.97,
+            opacity: 0,
+            duration: 0.7,
+            ease: 'power3.out',
+            clearProps: 'transform,opacity',
+          },
+          0.08
+        )
+        .from(
+          '.hero-pill',
+          {
+            y: 18,
+            opacity: 0,
+            duration: 0.5,
+            ease: 'power2.out',
+            clearProps: 'transform,opacity',
+          },
+          0.25
+        )
+        .from(
+          '.hero-highlight',
+          {
+            y: 10,
+            opacity: 0,
+            duration: 0.4,
+            stagger: 0.06,
+            ease: 'back.out(1.6)',
+            clearProps: 'transform,opacity',
+          },
+          0.35
+        )
+
+      gsap.to('.hero-plane', {
+        y: -7,
+        x: 3,
+        rotation: 3,
+        duration: 2.2,
+        repeat: -1,
+        yoyo: true,
+        ease: 'sine.inOut',
+      })
+
+      gsap.to('.hero-spark', {
+        scale: 1.14,
+        opacity: 0.65,
+        duration: 1.4,
+        stagger: 0.4,
+        repeat: -1,
+        yoyo: true,
+        ease: 'sine.inOut',
+      })
+    })
+
+    return () => mm.revert()
+  }, [])
 
   return (
     <section
+      ref={sectionRef}
       aria-label="Hero"
       className="relative overflow-hidden bg-gradient-to-b from-[#FFFFFF] via-[#FFFFFF] to-[#F8FAFC] pt-24 sm:pt-28 lg:pt-24"
     >
@@ -120,7 +199,7 @@ export default function HeroSection() {
           {/* ================= LEFT COLUMN: COPY & CTAS ================= */}
           <div className="order-2 w-full text-center lg:order-1 lg:w-[46%] lg:py-10 lg:text-left">
             {/* Eyebrow Pill */}
-            <div className="mb-4 sm:mb-5 inline-flex items-center gap-2 rounded-full border border-amber-200/80 bg-[#FFFBEB] px-3.5 py-1.5 shadow-sm">
+            <div className="hero-stagger mb-4 sm:mb-5 inline-flex items-center gap-2 rounded-full border border-amber-200/80 bg-[#FFFBEB] px-3.5 py-1.5 shadow-sm">
               <span className="flex h-5 w-5 items-center justify-center rounded-full bg-amber-400 text-white">
                 <Star size={11} className="fill-current" />
               </span>
@@ -130,11 +209,11 @@ export default function HeroSection() {
             </div>
 
             {/* Headline with Yellow Spark Rays */}
-            <div className="relative inline-block">
+            <div className="hero-stagger relative inline-block">
               {/* 3 Yellow burst rays top-right of headline */}
               <svg
                 viewBox="0 0 44 44"
-                className="pointer-events-none absolute -right-7 -top-4 hidden sm:block w-9 h-9 text-amber-400"
+                className="hero-spark pointer-events-none absolute -right-7 -top-4 hidden sm:block w-9 h-9 text-amber-400"
                 fill="none"
                 stroke="currentColor"
                 strokeWidth="3.2"
@@ -159,13 +238,13 @@ export default function HeroSection() {
             </div>
 
             {/* Subtitle */}
-            <p className="mx-auto mb-6 sm:mb-7 max-w-md text-sm sm:text-base md:text-[17px] leading-relaxed text-slate-600 lg:mx-0">
+            <p className="hero-stagger mx-auto mb-6 sm:mb-7 max-w-md text-sm sm:text-base md:text-[17px] leading-relaxed text-slate-600 lg:mx-0">
               A joyful beginning with caring teachers, creative activities and{' '}
               <span className="font-bold text-[#3B82F6]">play-based</span> learning in Mandi Gobindgarh.
             </p>
 
             {/* CTA Buttons Row */}
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 lg:justify-start">
+            <div className="hero-stagger flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 lg:justify-start">
               <a
                 href="#enquiry"
                 className="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-full bg-[#2563EB] px-6 py-3.5 text-sm font-bold text-white shadow-[0_8px_20px_rgba(37,99,235,0.28)] transition-all hover:bg-[#1D4ED8] hover:-translate-y-0.5 active:translate-y-0"
@@ -188,7 +267,7 @@ export default function HeroSection() {
           </div>
 
           {/* ================= RIGHT COLUMN: ORGANIC WAVE PHOTO WITH DOODLES ================= */}
-          <div className="order-1 relative w-full lg:order-2 lg:w-[54%] pt-2 lg:pt-0">
+          <div className="hero-visual order-1 relative w-full lg:order-2 lg:w-[54%] pt-2 lg:pt-0">
             <div className="relative mx-auto lg:mx-0 w-full max-w-[540px] lg:max-w-none lg:w-[calc(100%+max(0px,(100vw-1240px)/2)+2.5rem)]">
 
               {/* Soft Yellow Crescent Hug along Top-Left Edge */}
@@ -204,7 +283,7 @@ export default function HeroSection() {
               {/* Left Blue Spark Rays near Teddy Bear */}
               <svg
                 viewBox="0 0 40 44"
-                className="pointer-events-none absolute left-1 sm:left-3 top-[58%] z-20 w-6 sm:w-8 text-[#2563EB]"
+                className="hero-spark pointer-events-none absolute left-1 sm:left-3 top-[58%] z-20 w-6 sm:w-8 text-[#2563EB]"
                 fill="none"
                 stroke="currentColor"
                 strokeWidth="3"
@@ -235,7 +314,7 @@ export default function HeroSection() {
                 {/* Paper Airplane with Dashed Loop Trail inside Top-Right */}
                 <svg
                   viewBox="0 0 110 85"
-                  className="pointer-events-none absolute right-[6%] top-[18%] z-20 w-14 sm:w-20 md:w-24 stroke-white fill-none stroke-[2.2] stroke-linecap-round stroke-linejoin-round drop-shadow-sm"
+                  className="hero-plane pointer-events-none absolute right-[6%] top-[18%] z-20 w-14 sm:w-20 md:w-24 stroke-white fill-none stroke-[2.2] stroke-linecap-round stroke-linejoin-round drop-shadow-sm"
                   aria-hidden="true"
                 >
                   <path
@@ -256,13 +335,13 @@ export default function HeroSection() {
         </div>
 
         {/* ================= FLOATING BOTTOM HIGHLIGHTS CARD ================= */}
-        <div className="relative z-20 mx-auto mt-4 sm:mt-6 lg:-mt-4 max-w-5xl">
+        <div className="hero-pill relative z-20 mx-auto mt-4 sm:mt-6 lg:-mt-4 max-w-5xl">
           <div className="rounded-2xl lg:rounded-full border border-slate-100 bg-white px-4 py-3.5 sm:px-8 sm:py-4 shadow-[0_12px_36px_rgba(15,23,42,0.07)]">
             <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5 lg:gap-0 lg:divide-x lg:divide-slate-200/80">
               {HIGHLIGHTS.map(({ icon: Icon, label, iconBg, iconColor }) => (
                 <div
                   key={label}
-                  className="flex items-center justify-start lg:justify-center gap-2.5 lg:px-3"
+                  className="hero-highlight flex items-center justify-start lg:justify-center gap-2.5 lg:px-3"
                 >
                   <span
                     className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full ${iconBg} ${iconColor}`}

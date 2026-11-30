@@ -74,12 +74,12 @@ export default function CaterpillarScrollbar() {
     }
 
     const onScroll = () => {
-      target = clamp(window.scrollY / maxScroll())
-      if (dragging) current = target
-      requestTick()
       widget.classList.add('nlh-cs-moving')
       clearTimeout(movingTimer)
       movingTimer = setTimeout(() => widget.classList.remove('nlh-cs-moving'), 160)
+      if (dragging) return
+      target = clamp(window.scrollY / maxScroll())
+      requestTick()
     }
 
     const onResize = () => {
@@ -100,7 +100,7 @@ export default function CaterpillarScrollbar() {
       const clamped = clamp(p)
       window.scrollTo({
         top: clamped * maxScroll(),
-        behavior: smooth && !reduce ? 'smooth' : 'auto',
+        behavior: smooth && !reduce ? 'smooth' : 'instant',
       })
     }
 
@@ -128,8 +128,11 @@ export default function CaterpillarScrollbar() {
     }
 
     const onTrackDown = (e) => {
-      jump(pointerProgress(e), true)
+      const p = clamp(pointerProgress(e))
       dragging = true
+      target = current = p
+      render(p)
+      jump(p, false)
       flower.classList.add('nlh-cs-dragging')
       flower.setPointerCapture?.(e.pointerId)
     }
