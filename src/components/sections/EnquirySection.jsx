@@ -51,31 +51,39 @@ export default function EnquirySection() {
 
     setSubmitting(true)
 
-    // 1. Send data directly to Google Sheet Web App
-    try {
-      await fetch(GOOGLE_SHEET_URL, {
+    const payload = {
+      name: form.name.trim(),
+      phone: form.phone.trim(),
+      program: form.program,
+      message: form.message.trim(),
+    }
+
+    // 1. Send data to Google Sheet Web App & Meta WhatsApp Cloud API in parallel
+    await Promise.allSettled([
+      fetch(GOOGLE_SHEET_URL, {
         method: 'POST',
         mode: 'no-cors',
         headers: {
           'Content-Type': 'text/plain;charset=utf-8',
         },
-        body: JSON.stringify({
-          name: form.name.trim(),
-          phone: form.phone.trim(),
-          program: form.program,
-          message: form.message.trim(),
-        }),
+        body: JSON.stringify(payload),
+      }).catch((err) => console.error('Google Sheet submit error:', err)),
+
+      fetch('/api/send-whatsapp', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(payload),
       })
-    } catch (err) {
-      console.error('Google Sheet submit error:', err)
-    }
-
-    // 2. Open WhatsApp with formatted admission details
-    const msg = `*NexGen Playway — School Visit Enquiry*\n\n*Name:* ${form.name.trim()}\n*Phone:* +91 ${form.phone.trim()}\n*Admission:* ${form.program}${
-      form.message.trim() ? `\n*Message:* ${form.message.trim()}` : ''
-    }\n\nPlease share admission details and schedule a campus visit.`
-
-    window.open(`https://wa.me/919914300819?text=${encodeURIComponent(msg)}`, '_blank')
+        .then(async (res) => {
+          const data = await res.json().catch(() => ({}))
+          if (!res.ok) {
+            console.error('WhatsApp API failed:', data)
+          }
+        })
+        .catch((err) => console.error('WhatsApp submit error:', err)),
+    ])
 
     setSubmitting(false)
     setSubmitted(true)
