@@ -1,6 +1,6 @@
 import { useState, useEffect, useMemo } from 'react'
 import { X } from 'lucide-react'
-import { GALLERY_IMAGES } from '../../data/index.js'
+import { useSiteContent } from '../../context/SiteContentContext.jsx'
 import SectionHeading from '../ui/SectionHeading.jsx'
 
 function shuffleArray(items) {
@@ -13,11 +13,12 @@ function shuffleArray(items) {
 }
 
 export default function CampusGallerySection() {
+  const { gallery } = useSiteContent()
   const [lightbox, setLightbox] = useState(null)
 
   // Shuffle once per page load so Yoga, Dance, Halloween, Campus & Celebrations mix naturally
   const { topList, bottomList } = useMemo(() => {
-    const shuffled = shuffleArray(GALLERY_IMAGES)
+    const shuffled = shuffleArray(gallery)
     const midpoint = Math.ceil(shuffled.length / 2)
     const topImages = shuffled.slice(0, midpoint)
     const bottomImages = shuffled.slice(midpoint)
@@ -25,7 +26,7 @@ export default function CampusGallerySection() {
       topList: [...topImages, ...topImages],
       bottomList: [...bottomImages, ...bottomImages],
     }
-  }, [])
+  }, [gallery])
 
   useEffect(() => {
     if (!lightbox) return
@@ -72,12 +73,23 @@ export default function CampusGallerySection() {
               onClick={() => setLightbox(img)}
             >
               <div className="h-40 w-56 sm:h-52 sm:w-72 md:h-56 md:w-80 overflow-hidden bg-gray-100">
-                <img
-                  src={img.src}
-                  alt={img.alt}
-                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                  loading="lazy"
-                />
+                {img.type === 'video' ? (
+                  <video
+                    src={img.src}
+                    muted
+                    autoPlay
+                    loop
+                    playsInline
+                    className="h-full w-full object-cover"
+                  />
+                ) : (
+                  <img
+                    src={img.src}
+                    alt={img.alt}
+                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                )}
               </div>
             </div>
           ))}
@@ -92,12 +104,23 @@ export default function CampusGallerySection() {
               onClick={() => setLightbox(img)}
             >
               <div className="h-40 w-56 sm:h-52 sm:w-72 md:h-56 md:w-80 overflow-hidden bg-gray-100">
-                <img
-                  src={img.src}
-                  alt={img.alt}
-                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                  loading="lazy"
-                />
+                {img.type === 'video' ? (
+                  <video
+                    src={img.src}
+                    muted
+                    autoPlay
+                    loop
+                    playsInline
+                    className="h-full w-full object-cover"
+                  />
+                ) : (
+                  <img
+                    src={img.src}
+                    alt={img.alt}
+                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                )}
               </div>
             </div>
           ))}

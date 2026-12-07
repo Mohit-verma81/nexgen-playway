@@ -2,6 +2,16 @@ import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { Volume2, VolumeX } from "lucide-react";
 import SectionHeading from "../ui/SectionHeading.jsx";
+import { useSiteContent } from "../../context/SiteContentContext.jsx";
+
+const DEFAULT_BUBBLE_LAYOUTS = [
+  "lg:absolute lg:left-[1%] lg:top-[10px]",
+  "mt-8 lg:mt-0 lg:absolute lg:left-[37%] lg:top-[80px]",
+  "lg:absolute lg:left-[67%] lg:top-0",
+  "mt-8 lg:mt-0 lg:absolute lg:left-[9%] lg:top-[430px]",
+  "lg:absolute lg:left-[38%] lg:top-[390px]",
+  "mt-8 lg:mt-0 lg:absolute lg:left-[71%] lg:top-[365px]",
+];
 
 const NAVY = "#1E2A5E";
 
@@ -83,6 +93,7 @@ function CartoonStar({ size, fill }) {
 }
 
 export default function VideoMomentsSection() {
+  const { videoBubbles } = useSiteContent();
   const sectionRef = useRef(null);
   const videoRefs = useRef([]);
   const [soundIdx, setSoundIdx] = useState(null);
@@ -302,10 +313,11 @@ export default function VideoMomentsSection() {
       </div>
 
       <div className="relative z-10 mx-auto mt-14 grid max-w-6xl grid-cols-2 items-start justify-items-center gap-x-4 gap-y-6 px-4 md:gap-y-10 lg:relative lg:mt-16 lg:block lg:h-[720px]">
-        {BUBBLES.map((b, i) => {
+        {(videoBubbles && videoBubbles.length > 0 ? videoBubbles : BUBBLES).map((b, i) => {
           const isActive = soundIdx === i;
+          const layoutCls = b.layout || DEFAULT_BUBBLE_LAYOUTS[i % DEFAULT_BUBBLE_LAYOUTS.length];
           return (
-            <div key={b.src} className={`flex justify-center ${b.layout}`}>
+            <div key={b.id || `${b.src}-${i}`} className={`flex justify-center ${layoutCls}`}>
               <div data-float className="relative pb-14">
                 <div
                   className={`relative cursor-pointer rounded-full outline-none ${SIZES[b.size]}`}

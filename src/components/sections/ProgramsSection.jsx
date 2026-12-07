@@ -1,7 +1,8 @@
-import { PROGRAMS } from '../../data/index.js'
+import { useSiteContent } from '../../context/SiteContentContext.jsx'
 import SectionHeading from '../ui/SectionHeading.jsx'
 
 export default function ProgramsSection() {
+  const { programs } = useSiteContent()
   return (
     <section id="programs" className="relative overflow-hidden bg-white section-pad">
       <div className="container-content">
@@ -14,7 +15,7 @@ export default function ProgramsSection() {
 
         {/* 4 Clean, Lightweight Program Cards */}
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {PROGRAMS.map((p) => (
+          {programs.map((p) => (
             <div
               key={p.id}
               className="group flex flex-col overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-black/5 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl"

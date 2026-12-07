@@ -5,7 +5,9 @@ import FlyingButterfly from './components/ui/FlyingButterfly.jsx'
 import Preloader from './components/ui/Preloader.jsx'
 import CaterpillarScrollbar from './components/ui/CaterpillarScrollbar.jsx'
 import { MessageCircle, Phone } from 'lucide-react'
+import { SiteContentProvider } from './context/SiteContentContext.jsx'
 
+const AdminApp = lazy(() => import('./admin/AdminApp.jsx'))
 const Footer = lazy(() => import('./components/layout/Footer.jsx'))
 const EnquirySection = lazy(() => import('./components/sections/EnquirySection.jsx'))
 const ProgramsSection = lazy(() => import('./components/sections/ProgramsSection.jsx'))
@@ -17,12 +19,32 @@ const EventsSection = lazy(() => import('./components/sections/EventsSection.jsx
 const ParentSpeakSection = lazy(() => import('./components/sections/ParentSpeakSection.jsx'))
 const ContactSection = lazy(() => import('./components/sections/ContactSection.jsx'))
 
+export const ADMIN_BASE_PATH = '/v1/internal-admin-k7x2'
+
 export default function App() {
+  const isAdminRoute =
+    typeof window !== 'undefined' &&
+    window.location.pathname.startsWith(ADMIN_BASE_PATH)
+
   /* Show preloader; hides itself after first visit (sessionStorage guard inside) */
-  const [showPreloader, setShowPreloader] = useState(true)
+  const [showPreloader, setShowPreloader] = useState(!isAdminRoute)
+
+  if (isAdminRoute) {
+    return (
+      <Suspense
+        fallback={
+          <div className="flex min-h-screen items-center justify-center bg-[#F8FAFC] text-sm font-medium text-slate-500">
+            Loading NexGen Admin...
+          </div>
+        }
+      >
+        <AdminApp basePath={ADMIN_BASE_PATH} />
+      </Suspense>
+    )
+  }
 
   return (
-    <>
+    <SiteContentProvider>
       {/* Preloader — shown once per session */}
       {showPreloader && (
         <Preloader onComplete={() => setShowPreloader(false)} />
@@ -81,6 +103,6 @@ export default function App() {
           <Phone size={24} />
         </a>
       </div>
-    </>
+    </SiteContentProvider>
   )
 }

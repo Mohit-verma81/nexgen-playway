@@ -11,6 +11,16 @@ import {
   Palette,
   ShieldCheck,
 } from 'lucide-react'
+import { useSiteContent } from '../../context/SiteContentContext.jsx'
+
+const HIGHLIGHT_ICONS = {
+  Brain: { icon: Brain, iconBg: 'bg-amber-100', iconColor: 'text-amber-500' },
+  Smile: { icon: Smile, iconBg: 'bg-amber-100', iconColor: 'text-amber-500' },
+  Heart: { icon: Heart, iconBg: 'bg-pink-50', iconColor: 'text-pink-500' },
+  Palette: { icon: Palette, iconBg: 'bg-orange-50', iconColor: 'text-orange-500' },
+  ShieldCheck: { icon: ShieldCheck, iconBg: 'bg-emerald-50', iconColor: 'text-emerald-500' },
+  Star: { icon: Star, iconBg: 'bg-blue-50', iconColor: 'text-blue-500' },
+}
 
 const HIGHLIGHTS = [
   {
@@ -64,6 +74,7 @@ const YELLOW_CRESCENT =
   'C 0.04,0.45 0.03,0.68 0.06,0.88 Z'
 
 export default function HeroSection() {
+  const { hero } = useSiteContent()
   const rawId = useId()
   const maskId = 'hero-wave-mask-' + rawId.replace(/:/g, '')
   const sectionRef = useRef(null)
@@ -204,7 +215,7 @@ export default function HeroSection() {
                 <Star size={11} className="fill-current" />
               </span>
               <span className="text-xs sm:text-[13px] font-bold tracking-wide text-navy">
-                A Bright Start for a Better Tomorrow
+                {hero?.eyebrow || 'A Bright Start for a Better Tomorrow'}
               </span>
             </div>
 
@@ -239,8 +250,12 @@ export default function HeroSection() {
 
             {/* Subtitle */}
             <p className="hero-stagger mx-auto mb-6 sm:mb-7 max-w-md text-sm sm:text-base md:text-[17px] leading-relaxed text-slate-600 lg:mx-0">
-              A joyful beginning with caring teachers, creative activities and{' '}
-              <span className="font-bold text-[#3B82F6]">play-based</span> learning in Mandi Gobindgarh.
+              {hero?.subtitle || (
+                <>
+                  A joyful beginning with caring teachers, creative activities and{' '}
+                  <span className="font-bold text-[#3B82F6]">play-based</span> learning in Mandi Gobindgarh.
+                </>
+              )}
             </p>
 
             {/* CTA Buttons Row */}
@@ -250,7 +265,7 @@ export default function HeroSection() {
                 className="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-full bg-[#2563EB] px-6 py-3.5 text-sm font-bold text-white shadow-[0_8px_20px_rgba(37,99,235,0.28)] transition-all hover:bg-[#1D4ED8] hover:-translate-y-0.5 active:translate-y-0"
               >
                 <Calendar size={16} />
-                <span>Book a School Visit</span>
+                <span>{hero?.primaryCtaLabel || 'Book a School Visit'}</span>
                 <ArrowRight size={15} />
               </a>
 
@@ -261,7 +276,7 @@ export default function HeroSection() {
                 <span className="flex h-7 w-7 items-center justify-center rounded-full bg-navy text-white">
                   <Play size={11} className="ml-0.5 fill-current" />
                 </span>
-                <span>Watch Our Campus</span>
+                <span>{hero?.secondaryCtaLabel || 'Watch Our Campus'}</span>
               </a>
             </div>
           </div>
@@ -305,8 +320,8 @@ export default function HeroSection() {
                 }}
               >
                 <img
-                  src="/assets/hero-toddler-photo.png"
-                  alt="Happy child playing with teddy bear and colourful rings at NexGen Playway"
+                  src={hero?.heroImage || '/assets/hero-toddler-photo.png'}
+                  alt={hero?.heroImageAlt || 'Happy child playing with teddy bear and colourful rings at NexGen Playway'}
                   className="h-full w-full object-cover object-center"
                   loading="eager"
                 />
@@ -338,9 +353,14 @@ export default function HeroSection() {
         <div className="hero-pill relative z-20 mx-auto mt-4 sm:mt-6 lg:-mt-4 max-w-5xl">
           <div className="rounded-2xl lg:rounded-full border border-slate-100 bg-white px-4 py-3.5 sm:px-8 sm:py-4 shadow-[0_12px_36px_rgba(15,23,42,0.07)]">
             <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5 lg:gap-0 lg:divide-x lg:divide-slate-200/80">
-              {HIGHLIGHTS.map(({ icon: Icon, label, iconBg, iconColor }) => (
+              {(hero?.highlights || HIGHLIGHTS).map((item) => {
+                const iconMeta = HIGHLIGHT_ICONS[item.icon] || HIGHLIGHT_ICONS.Star
+                const Icon = item.icon && typeof item.icon !== 'string' ? item.icon : iconMeta.icon
+                const iconBg = item.iconBg || iconMeta.iconBg
+                const iconColor = item.iconColor || iconMeta.iconColor
+                return (
                 <div
-                  key={label}
+                  key={item.id || item.label}
                   className="hero-highlight flex items-center justify-start lg:justify-center gap-2.5 lg:px-3"
                 >
                   <span
@@ -349,10 +369,11 @@ export default function HeroSection() {
                     <Icon size={18} strokeWidth={2.2} />
                   </span>
                   <span className="text-xs sm:text-[13px] font-bold leading-tight text-navy">
-                    {label}
+                    {item.label}
                   </span>
                 </div>
-              ))}
+                )
+              })}
             </div>
           </div>
         </div>

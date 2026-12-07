@@ -1,8 +1,19 @@
 {
   "framework": "vite",
+  "headers": [
+    {
+      "source": "/v1/internal-admin-k7x2(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
+  ],
   "rewrites": [
     {
-      "source": "/(.*)",
+      "source": "/((?!api/).*)",
       "destination": "/index.html"
     }
   ]

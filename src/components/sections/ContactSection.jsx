@@ -1,8 +1,9 @@
 import { MapPin, Phone, UserCheck, Instagram, MessageCircle, Compass } from 'lucide-react'
-import { CONTACT } from '../../data/index.js'
+import { useSiteContent } from '../../context/SiteContentContext.jsx'
 import SectionHeading from '../ui/SectionHeading.jsx'
 
 export default function ContactSection() {
+  const { contact: CONTACT } = useSiteContent()
   return (
     <section id="contact" className="bg-white section-pad">
       <div className="container-content">

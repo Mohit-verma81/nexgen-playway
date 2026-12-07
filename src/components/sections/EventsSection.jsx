@@ -8,6 +8,7 @@ import {
   ChevronRight,
   Play,
 } from 'lucide-react'
+import { useSiteContent } from '../../context/SiteContentContext.jsx'
 
 function buildGallery(folder, featured, extraFiles, baseTitle, baseCaption) {
   const isVideo = (file) => /\.(mp4|webm|mov)$/i.test(file)
@@ -373,6 +374,9 @@ function BrushRays({ color }) {
 }
 
 export default function EventsSection() {
+  const { events: cmsEvents } = useSiteContent()
+  const eventCards = cmsEvents && cmsEvents.length > 0 ? cmsEvents : EVENT_CARDS
+
   const [activeEvent, setActiveEvent] = useState(null)
   const [lightboxOpen, setLightboxOpen] = useState(false)
   const [modalIndex, setModalIndex] = useState(0)
@@ -521,7 +525,7 @@ export default function EventsSection() {
 
         {/* ================= 2x4 CARD GRID ================= */}
         <div className="mt-10 sm:mt-14 grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 lg:gap-7">
-          {EVENT_CARDS.map((card) => (
+          {eventCards.map((card) => (
             <div
               key={card.id}
               role="button"

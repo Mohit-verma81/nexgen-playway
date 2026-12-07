@@ -1,0 +1,1223 @@
+{
+  "hero": {
+    "eyebrow": "Admissions Open 2026–27",
+    "subtitle": "A joyful beginning with caring teachers, creative activities and play-based learning in Mandi Gobindgarh.",
+    "heroImage": "/uploads/1796628302005-hero-toddler-photo.png",
+    "heroImageAlt": "Happy child playing with teddy bear and colourful rings at NexGen Playway",
+    "primaryCtaLabel": "Book a School Visit",
+    "secondaryCtaLabel": "Watch Our Campus",
+    "highlights": [
+      {
+        "id": "hl-1",
+        "label": "Early Brain Growth",
+        "icon": "Brain"
+      },
+      {
+        "id": "hl-2",
+        "label": "Play-Based Learning",
+        "icon": "Smile"
+      },
+      {
+        "id": "hl-3",
+        "label": "Social Confidence",
+        "icon": "Heart"
+      },
+      {
+        "id": "hl-4",
+        "label": "Art & Creativity",
+        "icon": "Palette"
+      },
+      {
+        "id": "hl-5",
+        "label": "Safe Play Zone",
+        "icon": "ShieldCheck"
+      }
+    ]
+  },
+  "programs": [
+    {
+      "id": "playgroup",
+      "title": "Playgroup",
+      "age": "2 – 3 years",
+      "image": "/assets/images/programs/playgroup-girl.jpg",
+      "description": "A happy first step into school with songs, play, movement and making friends.",
+      "accentColor": "#FF6B6B",
+      "enquireText": "Enquire for Playgroup"
+    },
+    {
+      "id": "nursery",
+      "title": "Nursery",
+      "age": "3 – 4 years",
+      "image": "/assets/images/programs/nursery-classroom.jpg",
+      "description": "Early letters, numbers, colours and shapes through stories, rhymes and hands-on activities.",
+      "accentColor": "#0EA5E9",
+      "enquireText": "Enquire for Nursery"
+    },
+    {
+      "id": "lkg",
+      "title": "LKG",
+      "age": "4 – 5 years",
+      "image": "/assets/images/programs/lkg-smart-class.jpg",
+      "description": "Building reading, writing and number skills with confidence and curiosity.",
+      "accentColor": "#10B981",
+      "enquireText": "Enquire for LKG"
+    },
+    {
+      "id": "ukg",
+      "title": "UKG",
+      "age": "5 – 6 years",
+      "image": "/assets/images/programs/ukg-smart-screen.jpg",
+      "description": "School-readiness with stronger basics, communication skills and good habits.",
+      "accentColor": "#8B5CF6",
+      "enquireText": "Enquire for UKG"
+    }
+  ],
+  "galleryCategories": [
+    "Campus",
+    "Classroom",
+    "Activity",
+    "Celebration"
+  ],
+  "gallery": [
+    {
+      "id": "gal-1",
+      "type": "image",
+      "src": "/assets/images/campus-tour/building.jpg",
+      "alt": "NexGen Playway & Academy Building Exterior",
+      "title": "School Campus Building",
+      "category": "Campus"
+    },
+    {
+      "id": "gal-2",
+      "type": "image",
+      "src": "/assets/images/campus-tour/entrance.jpg",
+      "alt": "Decorated entrance with tree mural",
+      "title": "Decorated Entrance & Tree Mural",
+      "category": "Campus"
+    },
+    {
+      "id": "gal-3",
+      "type": "image",
+      "src": "/assets/images/campus-tour/classroom-1.jpg",
+      "alt": "Classroom with mushroom mural and kid desks",
+      "title": "Activity Classroom",
+      "category": "Classroom"
+    },
+    {
+      "id": "gal-4",
+      "type": "image",
+      "src": "/assets/images/campus-tour/smart-tv.jpg",
+      "alt": "Smart TV panel in classroom",
+      "title": "Smart Screen Learning",
+      "category": "Campus"
+    },
+    {
+      "id": "gal-5",
+      "type": "image",
+      "src": "/assets/images/campus-tour/activity-hall.jpg",
+      "alt": "Activity hall with soft green carpet",
+      "title": "Activity & Movement Hall",
+      "category": "Campus"
+    },
+    {
+      "id": "gal-6",
+      "type": "image",
+      "src": "/assets/images/campus-tour/artist-wall.jpg",
+      "alt": "Every Child is an Artist wall decoration",
+      "title": "Creative Art Wall",
+      "category": "Campus"
+    },
+    {
+      "id": "gal-7",
+      "type": "image",
+      "src": "/assets/images/campus-tour/play-area.jpg",
+      "alt": "Indoor safe play area",
+      "title": "Indoor Play Zone",
+      "category": "Campus"
+    },
+    {
+      "id": "gal-8",
+      "type": "image",
+      "src": "/assets/images/campus-tour/reception.jpg",
+      "alt": "NexGen reception and counselling desk",
+      "title": "Reception & Help Desk",
+      "category": "Campus"
+    },
+    {
+      "id": "gal-9",
+      "type": "image",
+      "src": "/assets/event/yoga/yoga-01.jpg",
+      "alt": "Children practicing morning yoga on soft mats",
+      "title": "Morning Yoga Circle",
+      "category": "Activity"
+    },
+    {
+      "id": "gal-10",
+      "type": "image",
+      "src": "/assets/event/yoga/yoga-02.jpg",
+      "alt": "Preschoolers doing calm breathing exercises",
+      "title": "Mindfulness & Breathing",
+      "category": "Activity"
+    },
+    {
+      "id": "gal-11",
+      "type": "image",
+      "src": "/assets/event/yoga/yoga-03.jpg",
+      "alt": "Kids practicing playful yoga postures",
+      "title": "Animal Yoga Poses",
+      "category": "Activity"
+    },
+    {
+      "id": "gal-12",
+      "type": "image",
+      "src": "/assets/event/yoga/yoga-04.jpg",
+      "alt": "Morning stretch and balance session",
+      "title": "Yoga & Balance Fun",
+      "category": "Activity"
+    },
+    {
+      "id": "gal-13",
+      "type": "image",
+      "src": "/assets/event/dance-rhythm/dance-01.jpg",
+      "alt": "Children dancing during rhythm session",
+      "title": "Dance & Rhythm Fun",
+      "category": "Activity"
+    },
+    {
+      "id": "gal-14",
+      "type": "image",
+      "src": "/assets/event/dance-rhythm/dance-02.jpg",
+      "alt": "Kids expressing joy through music and dance",
+      "title": "Musical Expression",
+      "category": "Activity"
+    },
+    {
+      "id": "gal-15",
+      "type": "image",
+      "src": "/assets/event/dance-rhythm/dance-03.jpg",
+      "alt": "Group dance performance by little learners",
+      "title": "Happy Feet Dance Steps",
+      "category": "Activity"
+    },
+    {
+      "id": "gal-16",
+      "type": "image",
+      "src": "/assets/event/halloween/halloween-02.jpg",
+      "alt": "Halloween costume assembly at NexGen",
+      "title": "Halloween Costume Fiesta",
+      "category": "Celebration"
+    },
+    {
+      "id": "gal-17",
+      "type": "image",
+      "src": "/assets/event/halloween/halloween-05.jpg",
+      "alt": "Creative Halloween dress-up celebration",
+      "title": "Spooky Dress-Up Fun",
+      "category": "Celebration"
+    },
+    {
+      "id": "gal-18",
+      "type": "image",
+      "src": "/assets/event/halloween/halloween-08.jpg",
+      "alt": "Kids smiling in Halloween character outfits",
+      "title": "Little Stars in Costumes",
+      "category": "Celebration"
+    },
+    {
+      "id": "gal-19",
+      "type": "image",
+      "src": "/assets/event/halloween/halloween-10.jpg",
+      "alt": "Halloween classroom party and props",
+      "title": "Halloween Classroom Parade",
+      "category": "Celebration"
+    },
+    {
+      "id": "gal-20",
+      "type": "image",
+      "src": "/assets/event/halloween/halloween-13.jpg",
+      "alt": "Playful Halloween celebration moments",
+      "title": "Halloween Smiles",
+      "category": "Celebration"
+    },
+    {
+      "id": "gal-21",
+      "type": "image",
+      "src": "/assets/event/halloween/halloween-17.jpg",
+      "alt": "Children enjoying Halloween theme day",
+      "title": "Halloween Theme Day",
+      "category": "Celebration"
+    },
+    {
+      "id": "gal-22",
+      "type": "image",
+      "src": "/assets/event/playway-activities/campus-activity-16.jpg",
+      "alt": "Children enjoying indoor ride-on play",
+      "title": "Active Indoor Playtime",
+      "category": "Activity"
+    },
+    {
+      "id": "gal-23",
+      "type": "image",
+      "src": "/assets/event/playway-activities/campus-activity-17.jpg",
+      "alt": "Kids playing together on soft foam mats",
+      "title": "Play & Motor Skills",
+      "category": "Activity"
+    },
+    {
+      "id": "gal-24",
+      "type": "image",
+      "src": "/assets/event/playway-activities/campus-activity-19.jpg",
+      "alt": "Group activity and friendship moments",
+      "title": "Bonding & Social Growth",
+      "category": "Activity"
+    },
+    {
+      "id": "gal-25",
+      "type": "image",
+      "src": "/assets/event/playway-activities/campus-activity-20.jpg",
+      "alt": "Kids engaged in playful learning",
+      "title": "Hands-On Learning Fun",
+      "category": "Activity"
+    },
+    {
+      "id": "gal-26",
+      "type": "image",
+      "src": "/assets/event/diwali/diwali-01.jpg",
+      "alt": "Children enjoying Diwali festival celebrations",
+      "title": "Festive Diwali Celebrations",
+      "category": "Celebration"
+    },
+    {
+      "id": "gal-27",
+      "type": "image",
+      "src": "/assets/event/diwali/diwali-08.jpg",
+      "alt": "Kids crafting diyas and festival art",
+      "title": "Festival of Lights Craft",
+      "category": "Celebration"
+    },
+    {
+      "id": "gal-28",
+      "type": "image",
+      "src": "/assets/event/birthday-celebrations/celebration-15.jpg",
+      "alt": "Kids celebrating birthday & theme day at NexGen",
+      "title": "Colourful Theme Day Moments",
+      "category": "Celebration"
+    },
+    {
+      "id": "gal-29",
+      "type": "image",
+      "src": "/assets/event/birthday-celebrations/celebration-30.jpg",
+      "alt": "Joyful smiles during school celebration",
+      "title": "Happy Little Faces",
+      "category": "Celebration"
+    },
+    {
+      "id": "gal-30",
+      "type": "image",
+      "src": "/assets/event/gurudwara-visit/gurudwara-01.jpg",
+      "alt": "Children visiting Gurudwara Sahib for blessings",
+      "title": "Gurudwara Visit & Blessings",
+      "category": "Celebration"
+    }
+  ],
+  "videoBubbles": [
+    {
+      "id": "bub-1",
+      "title": "Playgroup Fun Circle",
+      "src": "/assets/video/Video-19234.mp4",
+      "color": "#4361EE",
+      "size": "large",
+      "layout": "lg:absolute lg:left-[1%] lg:top-[10px]"
+    },
+    {
+      "id": "bub-2",
+      "title": "Creative Play & Toys",
+      "src": "/assets/video/Video-55369.mp4",
+      "color": "#FBB740",
+      "size": "medium",
+      "layout": "mt-8 lg:mt-0 lg:absolute lg:left-[37%] lg:top-[80px]"
+    },
+    {
+      "id": "bub-3",
+      "title": "Outdoor Activity Moments",
+      "src": "/assets/video/Video-70873.mp4",
+      "color": "#6FBD30",
+      "size": "large",
+      "layout": "lg:absolute lg:left-[67%] lg:top-0"
+    },
+    {
+      "id": "bub-4",
+      "title": "Classroom Smiles",
+      "src": "/assets/video/Video-74576.mp4",
+      "color": "#FF5733",
+      "size": "small",
+      "layout": "mt-8 lg:mt-0 lg:absolute lg:left-[9%] lg:top-[430px]"
+    },
+    {
+      "id": "bub-5",
+      "title": "Music & Rhythm",
+      "src": "/assets/video/Video-92783.mp4",
+      "color": "#8FB0FF",
+      "size": "medium",
+      "layout": "lg:absolute lg:left-[38%] lg:top-[390px]"
+    },
+    {
+      "id": "bub-6",
+      "title": "Celebration Time",
+      "src": "/assets/video/Video-96393.mp4",
+      "color": "#1E2A5E",
+      "size": "small",
+      "layout": "mt-8 lg:mt-0 lg:absolute lg:left-[71%] lg:top-[365px]"
+    }
+  ],
+  "events": [
+    {
+      "id": "halloween",
+      "title": "Halloween Costume Fiesta",
+      "subtitle": "Spooky fun and creative costumes!",
+      "themeColor": "#E53E3E",
+      "bgColor": "bg-[#FFF5F5]",
+      "borderColor": "border-[#FED7D7]",
+      "iconBg": "bg-[#FED7D7]/70 text-[#E53E3E]",
+      "rayColor": "#FF8787",
+      "iconType": "diya",
+      "photos": [
+        {
+          "id": "halloween-feat-1",
+          "src": "/assets/event/halloween/halloween-02.jpg",
+          "type": "image",
+          "title": "Halloween Costume Assembly",
+          "caption": "Children showcasing their creative and colourful costumes during the morning circle."
+        },
+        {
+          "id": "halloween-feat-2",
+          "src": "/assets/event/halloween/halloween-13.jpg",
+          "type": "image",
+          "title": "Classroom Costume Parade",
+          "caption": "Joyful smiles as little ones share their character stories with friends."
+        },
+        {
+          "id": "halloween-extra-1",
+          "src": "/assets/event/halloween/reel.mp4",
+          "type": "video",
+          "title": "Halloween Fiesta Moment Reel",
+          "caption": "Playful costume dress-up, creative expression and Halloween fun at NexGen."
+        },
+        {
+          "id": "halloween-extra-2",
+          "src": "/assets/event/halloween/halloween-03.jpg",
+          "type": "image",
+          "title": "Halloween Fiesta Moment #4",
+          "caption": "Playful costume dress-up, creative expression and Halloween fun at NexGen."
+        },
+        {
+          "id": "halloween-extra-3",
+          "src": "/assets/event/halloween/halloween-04.jpg",
+          "type": "image",
+          "title": "Halloween Fiesta Moment #5",
+          "caption": "Playful costume dress-up, creative expression and Halloween fun at NexGen."
+        },
+        {
+          "id": "halloween-extra-4",
+          "src": "/assets/event/halloween/halloween-05.jpg",
+          "type": "image",
+          "title": "Halloween Fiesta Moment #6",
+          "caption": "Playful costume dress-up, creative expression and Halloween fun at NexGen."
+        },
+        {
+          "id": "halloween-extra-5",
+          "src": "/assets/event/halloween/halloween-06.jpg",
+          "type": "image",
+          "title": "Halloween Fiesta Moment #7",
+          "caption": "Playful costume dress-up, creative expression and Halloween fun at NexGen."
+        },
+        {
+          "id": "halloween-extra-6",
+          "src": "/assets/event/halloween/halloween-07.jpg",
+          "type": "image",
+          "title": "Halloween Fiesta Moment #8",
+          "caption": "Playful costume dress-up, creative expression and Halloween fun at NexGen."
+        },
+        {
+          "id": "halloween-extra-7",
+          "src": "/assets/event/halloween/halloween-08.jpg",
+          "type": "image",
+          "title": "Halloween Fiesta Moment #9",
+          "caption": "Playful costume dress-up, creative expression and Halloween fun at NexGen."
+        },
+        {
+          "id": "halloween-extra-8",
+          "src": "/assets/event/halloween/halloween-09.jpg",
+          "type": "image",
+          "title": "Halloween Fiesta Moment #10",
+          "caption": "Playful costume dress-up, creative expression and Halloween fun at NexGen."
+        },
+        {
+          "id": "halloween-extra-9",
+          "src": "/assets/event/halloween/halloween-10.jpg",
+          "type": "image",
+          "title": "Halloween Fiesta Moment #11",
+          "caption": "Playful costume dress-up, creative expression and Halloween fun at NexGen."
+        },
+        {
+          "id": "halloween-extra-10",
+          "src": "/assets/event/halloween/halloween-11.jpg",
+          "type": "image",
+          "title": "Halloween Fiesta Moment #12",
+          "caption": "Playful costume dress-up, creative expression and Halloween fun at NexGen."
+        },
+        {
+          "id": "halloween-extra-11",
+          "src": "/assets/event/halloween/halloween-12.jpg",
+          "type": "image",
+          "title": "Halloween Fiesta Moment #13",
+          "caption": "Playful costume dress-up, creative expression and Halloween fun at NexGen."
+        },
+        {
+          "id": "halloween-extra-12",
+          "src": "/assets/event/halloween/halloween-14.jpg",
+          "type": "image",
+          "title": "Halloween Fiesta Moment #14",
+          "caption": "Playful costume dress-up, creative expression and Halloween fun at NexGen."
+        },
+        {
+          "id": "halloween-extra-13",
+          "src": "/assets/event/halloween/halloween-15.jpg",
+          "type": "image",
+          "title": "Halloween Fiesta Moment #15",
+          "caption": "Playful costume dress-up, creative expression and Halloween fun at NexGen."
+        },
+        {
+          "id": "halloween-extra-14",
+          "src": "/assets/event/halloween/halloween-16.jpg",
+          "type": "image",
+          "title": "Halloween Fiesta Moment #16",
+          "caption": "Playful costume dress-up, creative expression and Halloween fun at NexGen."
+        },
+        {
+          "id": "halloween-extra-15",
+          "src": "/assets/event/halloween/halloween-17.jpg",
+          "type": "image",
+          "title": "Halloween Fiesta Moment #17",
+          "caption": "Playful costume dress-up, creative expression and Halloween fun at NexGen."
+        },
+        {
+          "id": "halloween-extra-16",
+          "src": "/assets/event/halloween/halloween-18.jpg",
+          "type": "image",
+          "title": "Halloween Fiesta Moment #18",
+          "caption": "Playful costume dress-up, creative expression and Halloween fun at NexGen."
+        },
+        {
+          "id": "halloween-extra-17",
+          "src": "/assets/event/halloween/halloween-19.jpg",
+          "type": "image",
+          "title": "Halloween Fiesta Moment #19",
+          "caption": "Playful costume dress-up, creative expression and Halloween fun at NexGen."
+        },
+        {
+          "id": "halloween-extra-18",
+          "src": "/assets/event/halloween/halloween-21.jpg",
+          "type": "image",
+          "title": "Halloween Fiesta Moment #20",
+          "caption": "Playful costume dress-up, creative expression and Halloween fun at NexGen."
+        }
+      ]
+    },
+    {
+      "id": "gurudwara",
+      "title": "Gurudwara Visit & Blessings",
+      "subtitle": "Peaceful darshan, gratitude and prayers.",
+      "themeColor": "#D97706",
+      "bgColor": "bg-[#FFFBEB]",
+      "borderColor": "border-[#FDE68A]",
+      "iconBg": "bg-[#FDE68A]/70 text-[#D97706]",
+      "rayColor": "#FBB740",
+      "iconType": "people",
+      "photos": [
+        {
+          "id": "gurudwara-visit-feat-1",
+          "src": "/assets/event/gurudwara-visit/gurudwara-01.jpg",
+          "type": "image",
+          "title": "Gurudwara Sahib Darshan",
+          "caption": "Children learning values of gratitude, sharing and seeking elders blessings."
+        },
+        {
+          "id": "gurudwara-visit-feat-2",
+          "src": "/assets/event/gurudwara-visit/gurudwara-02.jpg",
+          "type": "image",
+          "title": "Community Warmth & Prayers",
+          "caption": "Quiet moments of reflection and moral education in early childhood."
+        }
+      ]
+    },
+    {
+      "id": "playway-activities",
+      "title": "Playway Fun & Activities",
+      "subtitle": "Playful learning, art and everyday joy!",
+      "themeColor": "#16A34A",
+      "bgColor": "bg-[#F0FDF4]",
+      "borderColor": "border-[#BBF7D0]",
+      "iconBg": "bg-[#BBF7D0]/70 text-[#16A34A]",
+      "rayColor": "#34D399",
+      "iconType": "palette",
+      "photos": [
+        {
+          "id": "playway-activities-feat-1",
+          "src": "/assets/event/playway-activities/campus-activity-16.jpg",
+          "type": "image",
+          "title": "Active Classroom Engagement",
+          "caption": "Hands-on play, motor skill games and joyful learning moments at NexGen."
+        },
+        {
+          "id": "playway-activities-feat-2",
+          "src": "/assets/event/playway-activities/campus-activity-17.jpg",
+          "type": "image",
+          "title": "Safe Soft Play & Discovery",
+          "caption": "Children exploring creativity, blocks and group activities with caring mentors."
+        },
+        {
+          "id": "playway-activities-extra-1",
+          "src": "/assets/event/playway-activities/insta-reel-01.mp4",
+          "type": "video",
+          "title": "Campus Activity Reel",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-2",
+          "src": "/assets/event/playway-activities/insta-reel-02.mp4",
+          "type": "video",
+          "title": "Campus Activity Reel",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-3",
+          "src": "/assets/event/playway-activities/insta-reel-03.mp4",
+          "type": "video",
+          "title": "Campus Activity Reel",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-4",
+          "src": "/assets/event/playway-activities/collecting-balls-activity.mp4",
+          "type": "video",
+          "title": "Campus Activity Reel",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-5",
+          "src": "/assets/event/playway-activities/mud-magic-sand-activity.mp4",
+          "type": "video",
+          "title": "Campus Activity Reel",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-6",
+          "src": "/assets/event/playway-activities/navratri-activity.mp4",
+          "type": "video",
+          "title": "Campus Activity Reel",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-7",
+          "src": "/assets/event/playway-activities/campus-video-01.mp4",
+          "type": "video",
+          "title": "Campus Activity Reel",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-8",
+          "src": "/assets/event/playway-activities/event-video-02.mp4",
+          "type": "video",
+          "title": "Campus Activity Reel",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-9",
+          "src": "/assets/event/playway-activities/event-video-03.mp4",
+          "type": "video",
+          "title": "Campus Activity Reel",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-10",
+          "src": "/assets/event/playway-activities/event-video-04.mp4",
+          "type": "video",
+          "title": "Campus Activity Reel",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-11",
+          "src": "/assets/event/playway-activities/event-video-05.mp4",
+          "type": "video",
+          "title": "Campus Activity Reel",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-12",
+          "src": "/assets/event/playway-activities/campus-activity-19.jpg",
+          "type": "image",
+          "title": "Campus Activity #14",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-13",
+          "src": "/assets/event/playway-activities/campus-activity-20.jpg",
+          "type": "image",
+          "title": "Campus Activity #15",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-14",
+          "src": "/assets/event/playway-activities/campus-activity-21.jpg",
+          "type": "image",
+          "title": "Campus Activity #16",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-15",
+          "src": "/assets/event/playway-activities/campus-activity-22.jpg",
+          "type": "image",
+          "title": "Campus Activity #17",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-16",
+          "src": "/assets/event/playway-activities/campus-activity-23.jpg",
+          "type": "image",
+          "title": "Campus Activity #18",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-17",
+          "src": "/assets/event/playway-activities/campus-01.jpg",
+          "type": "image",
+          "title": "Campus Activity #19",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-18",
+          "src": "/assets/event/playway-activities/campus-02.jpg",
+          "type": "image",
+          "title": "Campus Activity #20",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-19",
+          "src": "/assets/event/playway-activities/campus-03.jpg",
+          "type": "image",
+          "title": "Campus Activity #21",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-20",
+          "src": "/assets/event/playway-activities/campus-04.jpg",
+          "type": "image",
+          "title": "Campus Activity #22",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-21",
+          "src": "/assets/event/playway-activities/campus-05.jpg",
+          "type": "image",
+          "title": "Campus Activity #23",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-22",
+          "src": "/assets/event/playway-activities/campus-07.jpg",
+          "type": "image",
+          "title": "Campus Activity #24",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-23",
+          "src": "/assets/event/playway-activities/campus-08.jpg",
+          "type": "image",
+          "title": "Campus Activity #25",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-24",
+          "src": "/assets/event/playway-activities/campus-09.jpg",
+          "type": "image",
+          "title": "Campus Activity #26",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-25",
+          "src": "/assets/event/playway-activities/campus-10.jpg",
+          "type": "image",
+          "title": "Campus Activity #27",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-26",
+          "src": "/assets/event/playway-activities/campus-11.jpg",
+          "type": "image",
+          "title": "Campus Activity #28",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-27",
+          "src": "/assets/event/playway-activities/campus-12.jpg",
+          "type": "image",
+          "title": "Campus Activity #29",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-28",
+          "src": "/assets/event/playway-activities/campus-13.jpg",
+          "type": "image",
+          "title": "Campus Activity #30",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-29",
+          "src": "/assets/event/playway-activities/campus-14.jpg",
+          "type": "image",
+          "title": "Campus Activity #31",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        },
+        {
+          "id": "playway-activities-extra-30",
+          "src": "/assets/event/playway-activities/campus-15.jpg",
+          "type": "image",
+          "title": "Campus Activity #32",
+          "caption": "Joyful everyday classroom activities and play-based learning at NexGen."
+        }
+      ]
+    },
+    {
+      "id": "mindfulness",
+      "title": "Yoga",
+      "subtitle": "A calm mind, a happy heart.",
+      "themeColor": "#7C3AED",
+      "bgColor": "bg-[#FAF5FF]",
+      "borderColor": "border-[#E9D5FF]",
+      "iconBg": "bg-[#E9D5FF]/70 text-[#7C3AED]",
+      "rayColor": "#A78BFA",
+      "iconType": "mindful",
+      "photos": [
+        {
+          "id": "yoga-feat-1",
+          "src": "/assets/event/yoga/yoga-01.jpg",
+          "type": "image",
+          "title": "Morning Yoga Stretch Circle",
+          "caption": "Gentle stretching and breathing exercises on child-safe soft mats."
+        },
+        {
+          "id": "yoga-feat-2",
+          "src": "/assets/event/yoga/yoga-03.jpg",
+          "type": "image",
+          "title": "Calm Postures & Animal Poses",
+          "caption": "Building agility, bodily balance and calm concentration every morning."
+        },
+        {
+          "id": "yoga-extra-1",
+          "src": "/assets/event/yoga/yoga-02.jpg",
+          "type": "image",
+          "title": "Morning Yoga Session #3",
+          "caption": "Building balance, mindfulness and cheerful energy on soft mats."
+        },
+        {
+          "id": "yoga-extra-2",
+          "src": "/assets/event/yoga/yoga-04.jpg",
+          "type": "image",
+          "title": "Morning Yoga Session #4",
+          "caption": "Building balance, mindfulness and cheerful energy on soft mats."
+        }
+      ]
+    },
+    {
+      "id": "diwali",
+      "title": "Diwali Celebrations & Crafts",
+      "subtitle": "Crafting happiness for the festival of lights.",
+      "themeColor": "#65A30D",
+      "bgColor": "bg-[#F7FEE7]",
+      "borderColor": "border-[#D9F99D]",
+      "iconBg": "bg-[#D9F99D]/70 text-[#65A30D]",
+      "rayColor": "#A3E635",
+      "iconType": "palette",
+      "photos": [
+        {
+          "id": "diwali-feat-1",
+          "src": "/assets/event/diwali/diwali-01.jpg",
+          "type": "image",
+          "title": "Diwali Art & Rangoli Prep",
+          "caption": "Developing fine hand-eye coordination with tactile festival craft projects."
+        },
+        {
+          "id": "diwali-feat-2",
+          "src": "/assets/event/diwali/diwali-08.jpg",
+          "type": "image",
+          "title": "Festival of Lights Smiles",
+          "caption": "Creating handmade diyas and festive keepsakes to bring warmth home."
+        },
+        {
+          "id": "diwali-extra-1",
+          "src": "/assets/event/diwali/diwali-02.jpg",
+          "type": "image",
+          "title": "Diwali Celebration #3",
+          "caption": "Tactile art, festive crafts and joyful Diwali classroom celebrations."
+        },
+        {
+          "id": "diwali-extra-2",
+          "src": "/assets/event/diwali/diwali-03.jpg",
+          "type": "image",
+          "title": "Diwali Celebration #4",
+          "caption": "Tactile art, festive crafts and joyful Diwali classroom celebrations."
+        },
+        {
+          "id": "diwali-extra-3",
+          "src": "/assets/event/diwali/diwali-04.jpg",
+          "type": "image",
+          "title": "Diwali Celebration #5",
+          "caption": "Tactile art, festive crafts and joyful Diwali classroom celebrations."
+        },
+        {
+          "id": "diwali-extra-4",
+          "src": "/assets/event/diwali/diwali-05.jpg",
+          "type": "image",
+          "title": "Diwali Celebration #6",
+          "caption": "Tactile art, festive crafts and joyful Diwali classroom celebrations."
+        },
+        {
+          "id": "diwali-extra-5",
+          "src": "/assets/event/diwali/diwali-06.jpg",
+          "type": "image",
+          "title": "Diwali Celebration #7",
+          "caption": "Tactile art, festive crafts and joyful Diwali classroom celebrations."
+        },
+        {
+          "id": "diwali-extra-6",
+          "src": "/assets/event/diwali/diwali-07.jpg",
+          "type": "image",
+          "title": "Diwali Celebration #8",
+          "caption": "Tactile art, festive crafts and joyful Diwali classroom celebrations."
+        },
+        {
+          "id": "diwali-extra-7",
+          "src": "/assets/event/diwali/diwali-09.jpg",
+          "type": "image",
+          "title": "Diwali Celebration #9",
+          "caption": "Tactile art, festive crafts and joyful Diwali classroom celebrations."
+        },
+        {
+          "id": "diwali-extra-8",
+          "src": "/assets/event/diwali/diwali-10.jpg",
+          "type": "image",
+          "title": "Diwali Celebration #10",
+          "caption": "Tactile art, festive crafts and joyful Diwali classroom celebrations."
+        },
+        {
+          "id": "diwali-extra-9",
+          "src": "/assets/event/diwali/diwali-11.jpg",
+          "type": "image",
+          "title": "Diwali Celebration #11",
+          "caption": "Tactile art, festive crafts and joyful Diwali classroom celebrations."
+        },
+        {
+          "id": "diwali-extra-10",
+          "src": "/assets/event/diwali/diwali-12.jpg",
+          "type": "image",
+          "title": "Diwali Celebration #12",
+          "caption": "Tactile art, festive crafts and joyful Diwali classroom celebrations."
+        },
+        {
+          "id": "diwali-extra-11",
+          "src": "/assets/event/diwali/diwali-13.jpg",
+          "type": "image",
+          "title": "Diwali Celebration #13",
+          "caption": "Tactile art, festive crafts and joyful Diwali classroom celebrations."
+        },
+        {
+          "id": "diwali-extra-12",
+          "src": "/assets/event/diwali/diwali-14.jpg",
+          "type": "image",
+          "title": "Diwali Celebration #14",
+          "caption": "Tactile art, festive crafts and joyful Diwali classroom celebrations."
+        },
+        {
+          "id": "diwali-extra-13",
+          "src": "/assets/event/diwali/diwali-15.jpg",
+          "type": "image",
+          "title": "Diwali Celebration #15",
+          "caption": "Tactile art, festive crafts and joyful Diwali classroom celebrations."
+        },
+        {
+          "id": "diwali-extra-14",
+          "src": "/assets/event/diwali/diwali-video-01.mp4",
+          "type": "video",
+          "title": "Diwali Celebration Reel",
+          "caption": "Tactile art, festive crafts and joyful Diwali classroom celebrations."
+        }
+      ]
+    },
+    {
+      "id": "dushhera",
+      "title": "Dushhera Celebrations",
+      "subtitle": "Storytelling, culture and joyful traditions.",
+      "themeColor": "#EA580C",
+      "bgColor": "bg-[#FFF7ED]",
+      "borderColor": "border-[#FED7AA]",
+      "iconBg": "bg-[#FED7AA]/70 text-[#EA580C]",
+      "rayColor": "#FB923C",
+      "iconType": "diya",
+      "photos": [
+        {
+          "id": "dushhera-feat-1",
+          "src": "/assets/event/dushhera/dushhera-01.jpg",
+          "type": "image",
+          "title": "Dushhera Cultural Assembly",
+          "caption": "Children learning timeless values of good triumphing over evil."
+        },
+        {
+          "id": "dushhera-feat-2",
+          "src": "/assets/event/dushhera/dushhera-02.jpg",
+          "type": "image",
+          "title": "Festive Dress-Up & Joy",
+          "caption": "Celebrating Indian heritage with music, props and cheerful smiles."
+        },
+        {
+          "id": "dushhera-extra-1",
+          "src": "/assets/event/dushhera/dushhera-video-01.mp4",
+          "type": "video",
+          "title": "Dushhera Celebration Reel",
+          "caption": "Joyful cultural storytelling and Dushhera festivities at NexGen."
+        },
+        {
+          "id": "dushhera-extra-2",
+          "src": "/assets/event/dushhera/dushhera-video-02.mp4",
+          "type": "video",
+          "title": "Dushhera Celebration Reel",
+          "caption": "Joyful cultural storytelling and Dushhera festivities at NexGen."
+        }
+      ]
+    },
+    {
+      "id": "color-days",
+      "title": "Birthday Celebrations",
+      "subtitle": "A splash of colors and endless joy.",
+      "themeColor": "#2563EB",
+      "bgColor": "bg-[#EFF6FF]",
+      "borderColor": "border-[#BFDBFE]",
+      "iconBg": "bg-[#BFDBFE]/70 text-[#2563EB]",
+      "rayColor": "#60A5FA",
+      "iconType": "masks",
+      "photos": [
+        {
+          "id": "birthday-celebrations-feat-1",
+          "src": "/assets/event/birthday-celebrations/celebration-20.jpg",
+          "type": "image",
+          "title": "Themed Costume Assembly",
+          "caption": "Sensory discovery through color identification, group rhymes and theme dressing."
+        },
+        {
+          "id": "birthday-celebrations-feat-2",
+          "src": "/assets/event/birthday-celebrations/celebration-30.jpg",
+          "type": "image",
+          "title": "Vibrant Theme Day Smiles",
+          "caption": "Immersive themed activities bringing preschool storytelling alive."
+        },
+        {
+          "id": "birthday-celebrations-extra-1",
+          "src": "/assets/event/birthday-celebrations/celebration-15.jpg",
+          "type": "image",
+          "title": "Birthday & Theme Celebration #3",
+          "caption": "Smiling faces, colourful themes and joyful classroom celebrations."
+        },
+        {
+          "id": "birthday-celebrations-extra-2",
+          "src": "/assets/event/birthday-celebrations/celebration-17.jpg",
+          "type": "image",
+          "title": "Birthday & Theme Celebration #4",
+          "caption": "Smiling faces, colourful themes and joyful classroom celebrations."
+        },
+        {
+          "id": "birthday-celebrations-extra-3",
+          "src": "/assets/event/birthday-celebrations/celebration-21.jpg",
+          "type": "image",
+          "title": "Birthday & Theme Celebration #5",
+          "caption": "Smiling faces, colourful themes and joyful classroom celebrations."
+        },
+        {
+          "id": "birthday-celebrations-extra-4",
+          "src": "/assets/event/birthday-celebrations/celebration-22.jpg",
+          "type": "image",
+          "title": "Birthday & Theme Celebration #6",
+          "caption": "Smiling faces, colourful themes and joyful classroom celebrations."
+        },
+        {
+          "id": "birthday-celebrations-extra-5",
+          "src": "/assets/event/birthday-celebrations/celebration-29.jpg",
+          "type": "image",
+          "title": "Birthday & Theme Celebration #7",
+          "caption": "Smiling faces, colourful themes and joyful classroom celebrations."
+        },
+        {
+          "id": "birthday-celebrations-extra-6",
+          "src": "/assets/event/birthday-celebrations/celebration-31.jpg",
+          "type": "image",
+          "title": "Birthday & Theme Celebration #8",
+          "caption": "Smiling faces, colourful themes and joyful classroom celebrations."
+        },
+        {
+          "id": "birthday-celebrations-extra-7",
+          "src": "/assets/event/birthday-celebrations/celebration-33.jpg",
+          "type": "image",
+          "title": "Birthday & Theme Celebration #9",
+          "caption": "Smiling faces, colourful themes and joyful classroom celebrations."
+        },
+        {
+          "id": "birthday-celebrations-extra-8",
+          "src": "/assets/event/birthday-celebrations/celebration-34.jpg",
+          "type": "image",
+          "title": "Birthday & Theme Celebration #10",
+          "caption": "Smiling faces, colourful themes and joyful classroom celebrations."
+        },
+        {
+          "id": "birthday-celebrations-extra-9",
+          "src": "/assets/event/birthday-celebrations/celebration-36.jpg",
+          "type": "image",
+          "title": "Birthday & Theme Celebration #11",
+          "caption": "Smiling faces, colourful themes and joyful classroom celebrations."
+        },
+        {
+          "id": "birthday-celebrations-extra-10",
+          "src": "/assets/event/birthday-celebrations/celebration-37.jpg",
+          "type": "image",
+          "title": "Birthday & Theme Celebration #12",
+          "caption": "Smiling faces, colourful themes and joyful classroom celebrations."
+        },
+        {
+          "id": "birthday-celebrations-extra-11",
+          "src": "/assets/event/birthday-celebrations/birthday-video-01.mp4",
+          "type": "video",
+          "title": "Birthday & Theme Celebration Reel",
+          "caption": "Smiling faces, colourful themes and joyful classroom celebrations."
+        },
+        {
+          "id": "birthday-celebrations-extra-12",
+          "src": "/assets/event/birthday-celebrations/event-video-01.mp4",
+          "type": "video",
+          "title": "Birthday & Theme Celebration Reel",
+          "caption": "Smiling faces, colourful themes and joyful classroom celebrations."
+        }
+      ]
+    },
+    {
+      "id": "dance-rhythm",
+      "title": "Dance, Rhythm & Duppia",
+      "subtitle": "Groove, move and celebrate!",
+      "themeColor": "#C026D3",
+      "bgColor": "bg-[#FDF4FF]",
+      "borderColor": "border-[#F5D0FE]",
+      "iconBg": "bg-[#F5D0FE]/70 text-[#C026D3]",
+      "rayColor": "#F472B6",
+      "iconType": "dance",
+      "photos": [
+        {
+          "id": "dance-rhythm-feat-1",
+          "src": "/assets/event/dance-rhythm/dance-01.jpg",
+          "type": "image",
+          "title": "Happy Feet Dance Steps",
+          "caption": "Rhythmic coordination, stage presence and uninhibited musical joy."
+        },
+        {
+          "id": "dance-rhythm-feat-2",
+          "src": "/assets/event/dance-rhythm/dance-02.jpg",
+          "type": "image",
+          "title": "Musical Expression",
+          "caption": "Encouraging every child to step up, clap and shine with friends."
+        },
+        {
+          "id": "dance-rhythm-extra-1",
+          "src": "/assets/event/dance-rhythm/dance-03.jpg",
+          "type": "image",
+          "title": "Dance & Rhythm #3",
+          "caption": "Music, movement and cheerful stage confidence."
+        }
+      ]
+    }
+  ],
+  "parentSpeak": {
+    "testimonials": [
+      {
+        "id": "test-1",
+        "quote": "I really enjoyed being part of today's event. The atmosphere was so engaging and fun that I feel like coming back again and again. Thank you so much for such a memorable experience.",
+        "author": "Happy Parent",
+        "role": "Parent · Mandi Gobindgarh"
+      },
+      {
+        "id": "test-2",
+        "quote": "I had such a great time at today's event—it was so enjoyable that I'd love to join events like this every day. Huge congratulations on placing first in both diya making and rangoli making, and thank you for hosting such a wonderful celebration.",
+        "author": "Happy Parent",
+        "role": "Parent · Mandi Gobindgarh"
+      },
+      {
+        "id": "test-3",
+        "quote": "It felt wonderful to attend today's event. My child studies here and is always coming home having learned something new, and joining today gave me a great experience as well—something I'm excited about for my child's journey ahead.",
+        "author": "Happy Parent",
+        "role": "NexGen Playway · Mandi Gobindgarh"
+      },
+      {
+        "id": "test-4",
+        "quote": "The event was truly wonderful, and everyone thoroughly enjoyed themselves. Thank you so much for bringing everyone together, and all the best for next year.",
+        "author": "Happy Parent",
+        "role": "Parent · Mandi Gobindgarh"
+      }
+    ],
+    "videoStories": [
+      {
+        "id": "vid-1",
+        "src": "/assets/event/parent-videos/parent-video-01.mp4",
+        "poster": "/assets/event/parent-videos/parent-poster-01.webp",
+        "roleLabel": "Happy Parent",
+        "shortQuote": "I had such a wonderful time at the event—I enjoyed it so much that I'd love to experience it again and again. Truly the best!",
+        "longQuote": "I really enjoyed being part of today's event. The atmosphere was so engaging and fun that I feel like coming back again and again. Thank you so much for such a memorable experience.",
+        "accent": "#FF7043"
+      },
+      {
+        "id": "vid-2",
+        "src": "/assets/event/parent-videos/parent-video-02.mp4",
+        "poster": "/assets/event/parent-videos/parent-poster-02.webp",
+        "roleLabel": "Happy Parent",
+        "shortQuote": "I enjoyed today's event so much that I feel like attending gatherings like this every single day. Congratulations on coming first in both diya making and rangoli making!",
+        "longQuote": "I had such a great time at today's event—it was so enjoyable that I'd love to join events like this every day. Huge congratulations on placing first in both diya making and rangoli making, and thank you for hosting such a wonderful celebration.",
+        "accent": "#42A5F5"
+      },
+      {
+        "id": "vid-3",
+        "src": "/assets/event/parent-videos/parent-video-04.mp4",
+        "poster": "/assets/event/parent-videos/parent-poster-04.webp",
+        "roleLabel": "Parent Attendee",
+        "shortQuote": "Coming here felt so welcoming. My child studies here and loves it, learning new things every time, and attending today was a wonderful first-time experience for me too.",
+        "longQuote": "It felt wonderful to attend today's event. My child studies here and is always coming home having learned something new, and joining today gave me a great experience as well—something I'm excited about for my child's journey ahead.",
+        "accent": "#66BB6A"
+      },
+      {
+        "id": "vid-4",
+        "src": "/assets/event/parent-videos/parent-video-03.mp4",
+        "poster": "/assets/event/parent-videos/parent-poster-03.webp",
+        "roleLabel": "Happy Parent",
+        "shortQuote": "It was a wonderful gathering where everyone had a great time. Wishing everyone all the best for the year ahead!",
+        "longQuote": "The event was truly wonderful, and everyone thoroughly enjoyed themselves. Thank you so much for bringing everyone together, and all the best for next year.",
+        "accent": "#AB47BC"
+      }
+    ]
+  },
+  "contact": {
+    "phone1": "99143 00819",
+    "phone2": "94631 50819",
+    "phone1Tel": "tel:+919914300819",
+    "phone2Tel": "tel:+919463150819",
+    "whatsappLink": "https://wa.me/919914300819?text=Hi%2C%20I%20want%20to%20know%20about%20Playway%20admission.",
+    "directionsLink": "https://maps.app.goo.gl/9rc3h27E93yb8E4m7",
+    "address": "H No 7, Sec 20 B, Motia Khan, Mandi Gobindgarh, Punjab 147301",
+    "instagram": "https://www.instagram.com/nexgenplayway?cnvx=ZDNlZDc0MzIxNw==",
+    "instagramHandle": "@nexgenplayway",
+    "founder": "Sonia Arya",
+    "mapSrc": "https://maps.google.com/maps?q=M76R%2BH9%20Mandi%20Gobindgarh%2C%20Punjab&output=embed"
+  }
+}

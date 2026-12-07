@@ -18,6 +18,7 @@
       window.__NLH_PRELOADER_START = performance.now();
       try {
         if (
+          window.location.pathname.startsWith('/v1/internal-admin-k7x2') ||
           sessionStorage.getItem('nexgen_intro_shown') === '1' ||
           window.matchMedia('(prefers-reduced-motion: reduce)').matches
         ) {

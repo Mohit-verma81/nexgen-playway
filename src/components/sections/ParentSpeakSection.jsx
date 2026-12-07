@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import { ChevronLeft, ChevronRight, Play, X, Video, Volume2 } from 'lucide-react'
+import { useSiteContent } from '../../context/SiteContentContext.jsx'
 
 const TESTIMONIALS = [
   {
@@ -76,19 +77,25 @@ const VIDEO_STORIES = [
 ]
 
 export default function ParentSpeakSection() {
+  const { parentSpeak } = useSiteContent()
+  const testimonialsList =
+    parentSpeak?.testimonials?.length > 0 ? parentSpeak.testimonials : TESTIMONIALS
+  const videoStoriesList =
+    parentSpeak?.videoStories?.length > 0 ? parentSpeak.videoStories : VIDEO_STORIES
+
   const [current, setCurrent] = useState(0)
   const [isPaused, setIsPaused] = useState(false)
   const [activeVideo, setActiveVideo] = useState(null)
 
-  const prev = () => setCurrent((c) => (c === 0 ? TESTIMONIALS.length - 1 : c - 1))
-  const next = () => setCurrent((c) => (c === TESTIMONIALS.length - 1 ? 0 : c + 1))
+  const prev = () => setCurrent((c) => (c === 0 ? testimonialsList.length - 1 : c - 1))
+  const next = () => setCurrent((c) => (c === testimonialsList.length - 1 ? 0 : c + 1))
 
   // Auto-advance every 6.5 seconds when not hovered
   useEffect(() => {
     if (isPaused) return
     const timer = setInterval(next, 6500)
     return () => clearInterval(timer)
-  }, [isPaused])
+  }, [isPaused, testimonialsList.length])
 
   // ESC key listener to close video modal
   useEffect(() => {
@@ -109,7 +116,7 @@ export default function ParentSpeakSection() {
     }
   }, [activeVideo])
 
-  const t = TESTIMONIALS[current]
+  const t = testimonialsList[current % testimonialsList.length] || testimonialsList[0]
 
   return (
     <section
@@ -345,7 +352,7 @@ export default function ParentSpeakSection() {
 
             {/* Mobile Pagination Dots */}
             <div className="sm:hidden mt-4 flex items-center justify-center gap-2" role="tablist" aria-label="Testimonial slides">
-              {TESTIMONIALS.map((_, i) => (
+              {testimonialsList.map((_, i) => (
                 <button
                   key={i}
                   type="button"
@@ -380,7 +387,7 @@ export default function ParentSpeakSection() {
 
           {/* Reel Cards Grid */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-5">
-            {VIDEO_STORIES.map((item) => (
+            {videoStoriesList.map((item) => (
               <div
                 key={item.id}
                 onClick={() => setActiveVideo(item)}
